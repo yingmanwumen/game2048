@@ -1,0 +1,26 @@
+# OCaml
+*.annot
+*.cmo
+*.cma
+*.cmi
+*.a
+*.o
+*.cmx
+*.cmxs
+*.cmxa
+
+# Build directory
+_build/
+
+# Dune generated files
+*.install
+
+# Executable
+game2048
+game2048.exe
+
+# System files
+.DS_Store
+*~
+\#*\#
+.#*
